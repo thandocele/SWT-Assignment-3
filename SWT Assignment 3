@@ -1,0 +1,45 @@
+ Assignment 3: Static Testing Techniques 🔍
+
+Let's uncover the power of static testing! 🧪 This assignment will help you understand how walkthroughs, reviews, and inspections 👀 improve software quality before execution. You'll also explore static analysis tools 🛠️ and how they detect issues early, making development smoother and more efficient! 💡 Ready to test your knowledge? Let’s go! 🚀
+ Understanding Static Testing
+Static Testing involves reviewing software artifacts—such as code, design documents, and requirements—without executing the program. This early phase helps identify defects, inconsistencies, and potential issues before runtime. Key techniques include:
+
+Walkthroughs: Informal sessions led by the author to discuss and review documents.
+
+Reviews: Peer evaluations to assess quality and adherence to standards.
+
+Inspections: Formal, structured processes focusing on defect detection.
+
+🛠️ Popular Static Analysis Tools
+Static analysis tools automate the examination of code to detect potential issues early in the development process. Here are some widely used tools:
+
+SonarQube: An open-source platform that supports multiple programming languages and integrates with CI/CD pipelines to provide continuous inspection of code quality. It detects bugs, code smells, and security vulnerabilities.
+
+PMD: A static code analyzer for Java, JavaScript, and other languages. It identifies issues like unused variables, empty catch blocks, and unnecessary object creation.
+
+CodeSonar: A tool that performs inter-procedural analysis to find and fix bugs and security vulnerabilities in source and binary code. It supports languages like C, C++, Java, and C#.
+
+Polyspace: Developed by MathWorks, this tool uses abstract interpretation to detect or prove the absence of certain runtime errors in source code for C, C++, and Ada programming languages.
+
+Klocwork: A static code analysis tool that analyzes source code in real-time to identify security, safety, and reliability issues in languages like C, C++, C#, Java, JavaScript, and Python.
+
+✅ Benefits of Static Analysis Tools
+Early Detection: Identify defects and vulnerabilities before runtime, reducing the cost and effort of fixing issues later.
+
+Code Quality Improvement: Enforce coding standards and best practices, leading to cleaner and more maintainable code.
+
+Security Assurance: Detect potential security flaws early, helping to mitigate risks and enhance software security.
+
+Integration with Development Workflow: Many tools integrate seamlessly with CI/CD pipelines, providing continuous feedback to developers.
+
+💡 Enhancing Your Skills
+To level up your skills:
+
+Explore Tool Documentation: Familiarize yourself with the features and capabilities of tools like SonarQube, PMD, and CodeSonar.
+
+Integrate Tools into Your Workflow: Implement static analysis tools in your development process to automate code reviews and improve code quality.
+
+Stay Updated: Keep an eye on updates and new features of static analysis tools to leverage the latest advancements.
+
+Practice: Apply static analysis techniques to real-world projects to gain hands-on experience.
+
